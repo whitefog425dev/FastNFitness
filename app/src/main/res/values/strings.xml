@@ -52,7 +52,7 @@
     <string name="KmUnitLabel">Km</string>
     <string name="MilesUnitLabel">Miles</string>
     <string name="DurationLabel">Duration</string>   
-    <string name="ExerciceLabel">Exercice</string> 
+    <string name="ExerciceLabel">Exercise</string>
     
     <!-- Profil Fragment -->
     <string name="ProfilLabel">Profile</string>   
